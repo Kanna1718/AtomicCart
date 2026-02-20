@@ -49,4 +49,8 @@ def create_order_from_cart(user):
     # Clear cart
     cart.items.all().delete()
     
+    # Trigger Background Task (New!)
+    from .tasks import send_order_confirmation_email
+    send_order_confirmation_email.delay(order.id)
+    
     return order
