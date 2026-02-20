@@ -1,0 +1,12 @@
+Django>=5.0,<6.0
+djangorestframework
+psycopg2-binary
+djangorestframework-simplejwt
+redis
+celery
+django-redis
+django-cors-headers
+gunicorn
+python-dotenv
+webcolors
+drf-spectacular
